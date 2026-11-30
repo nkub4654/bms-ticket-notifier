@@ -69,6 +69,9 @@ REGION_MAP = {
     "kolkata":    ("KOLK",   "kolkata",    "22.573", "88.364", "tun"),
     "pune":       ("PUNE",   "pune",       "18.520", "73.856", "te2"),
     "kochi":      ("KOCH",   "kochi",      "9.932",  "76.267", "t9z"),
+    "trivandrum":         ("TRIV",   "trivandrum", "8.524",  "76.936", "t9w"),
+    "thiruvananthapuram": ("TRIV",   "trivandrum", "8.524",  "76.936", "t9w"),
+    "triv":               ("TRIV",   "trivandrum", "8.524",  "76.936", "t9w"),
 }
 
 
